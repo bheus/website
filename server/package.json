@@ -4,6 +4,6 @@
   "version": "1.0.0",
   "type": "module",
   "dependencies": {
-    "resend": "^6.40.0"
+    "resend": "^6.41.0"
   }
 }
