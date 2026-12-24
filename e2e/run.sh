@@ -8,7 +8,15 @@ version="$(node -p "require('$repo/package-lock.json').packages['node_modules/@p
 image="website-e2e:$version"
 
 docker build --quiet --platform linux/arm64 --build-arg "PLAYWRIGHT_VERSION=$version" \
-  -t "$image" "$repo/e2e" >/dev/null
+  --label website-e2e -t "$image" "$repo/e2e" >/dev/null
+
+remove_superseded_images() {
+  docker images website-e2e --format '{{.Repository}}:{{.Tag}}' | grep -vxF "$image" \
+    | xargs -n1 docker rmi
+  docker image prune --force --filter label=website-e2e
+}
+# Best effort: Docker refuses to remove an image a concurrent run is still using.
+remove_superseded_images >/dev/null 2>&1 || true
 
 # The npm cache persists between runs: a named volume locally, a host dir in CI.
 if [[ -n "${E2E_CACHE_DIR:-}" ]]; then
