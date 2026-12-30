@@ -4,7 +4,7 @@
 
 **Goal:** A Playwright suite (behavior + exact-pixel screenshots) that runs the production build and server, so Dependabot bumps are judged automatically.
 
-**Architecture:** Port of `~/Documents/GitHub/abraham/frontend/e2e` (read it for reference): a pinned linux/arm64 Playwright container builds the site, starts a fake Resend and `server/index.js`, and runs desktop + phone projects. CI runs it only on Dependabot PRs; a pre-push hook runs it locally.
+**Architecture:** Port of `~/Developer/Abraham/frontend/e2e` (read it for reference): a pinned linux/arm64 Playwright container builds the site, starts a fake Resend and `server/index.js`, and runs desktop + phone projects. CI runs it only on Dependabot PRs; a pre-push hook runs it locally.
 
 **Tech Stack:** `@playwright/test` (Chromium), Node 24, Docker, GitHub Actions `ubuntu-24.04-arm`.
 
