@@ -31,7 +31,7 @@ Maintain the split between professional and personal projects:
 
 - **TurboTax local stores and experts:** scalable discovery and profile infrastructure for hundreds of stores and thousands of experts serving local customers.
 - **Certified Pickleball Player:** credentials, gear, community discovery, and match analysis.
-- **Abraham:** a trading algorithm that beats the S&P 500 in historical testing. Keep the historical-testing qualifier, do not call it private, and link its CTA to the contact section.
+- **Abraham:** a trading system that looks for strong companies having a bad day, reads the news before it buys, and beat the S&P 500 in historical testing. Keep the historical-testing qualifier, do not call it private, and link its CTA to the contact section.
 - **GuiltySpark:** a log monitor/autonomous engineering tool that finds bugs and produces tested fixes.
 
 The exact approved destinations and current copy are documented in `AGENTS.md` and implemented in `src/App.jsx`.

@@ -68,7 +68,7 @@ const AbrahamVisual = () => (
       <span>ABRAHAM / 01</span>
       <span className="research-pill">SYSTEMATIC</span>
     </div>
-    <div className="chart-value">$2.47M <small>SIMULATED EQUITY</small></div>
+    <div className="chart-value">$32,359 <small>$10K SIMULATED, 2018–2025</small></div>
     <svg viewBox="0 0 600 190" preserveAspectRatio="none">
       <defs>
         <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
@@ -76,8 +76,8 @@ const AbrahamVisual = () => (
           <stop offset="1" stopColor="#d0a160" stopOpacity="0" />
         </linearGradient>
       </defs>
-      <path className="chart-area" d="M0 167 38 159 74 164 111 144 145 149 181 124 217 131 258 99 292 110 328 86 366 92 400 56 440 72 479 41 519 48 560 19 600 8V190H0Z" />
-      <path className="chart-line" d="M0 167 38 159 74 164 111 144 145 149 181 124 217 131 258 99 292 110 328 86 366 92 400 56 440 72 479 41 519 48 560 19 600 8" />
+      <path className="chart-area" d="M0 159 18 163 56 153 62 160 69 156 73 167 91 155 131 152 160 138 167 163 172 146 186 140 200 120 204 133 208 124 212 130 213 122 226 116 231 120 234 113 238 119 251 103 252 110 275 94 282 101 288 88 298 92 300 84 311 101 318 85 322 89 334 115 347 95 356 112 369 100 376 112 384 104 390 111 416 85 432 99 434 94 436 102 441 87 467 61 475 68 490 47 495 62 498 48 501 55 504 44 513 43 522 29 527 39 535 29 545 68 553 36 554 41 559 38 587 9 592 19 593 9 600 11V190H0Z" />
+      <path className="chart-line" d="M0 159 18 163 56 153 62 160 69 156 73 167 91 155 131 152 160 138 167 163 172 146 186 140 200 120 204 133 208 124 212 130 213 122 226 116 231 120 234 113 238 119 251 103 252 110 275 94 282 101 288 88 298 92 300 84 311 101 318 85 322 89 334 115 347 95 356 112 369 100 376 112 384 104 390 111 416 85 432 99 434 94 436 102 441 87 467 61 475 68 490 47 495 62 498 48 501 55 504 44 513 43 522 29 527 39 535 29 545 68 553 36 554 41 559 38 587 9 592 19 593 9 600 11" />
     </svg>
   </div>
 )
@@ -323,8 +323,8 @@ export default function App() {
             <ul className="project-grid project-grid--reverse">
               <ProjectCard
                 eyebrow="Abraham · Trading"
-                title="A trading system that shows its work."
-                description="Backed by reproducible research and disciplined risk controls, this algorithm uses evidence to beat (basically) every hunch—and, in historical testing, the S&amp;P&nbsp;500."
+                title="A trading system that reads the news before it buys."
+                description="Abraham looks for strong companies having a bad day. In historical testing, it beat the S&amp;P&nbsp;500."
                 href="#contact"
                 linkLabel="Ask for details"
                 className="project-card--contact"
