@@ -40,8 +40,8 @@ though it came from the same person.
 - **First person, spoken to "you."** Contractions, plain words, short sentences. It reads
   like Brendan talking across a table, not a firm addressing a client.
 - **Confident without hype.** Claims are concrete ("hundreds of stores and thousands of
-  expert profiles") and qualifiers stay even inside a joke ("beat (basically) every hunch—
-  and, in historical testing, the S&P 500"). No superlatives, buzzwords, or urgency.
+  expert profiles") and qualifiers stay in, however short the pitch ("In historical
+  testing, it beat the S&P 500"). No superlatives, buzzwords, or urgency.
 - **Warm and inviting, never pushy.** "Go on, tell me." "I'll take you seriously." The
   reader is invited to start a conversation, never sold to.
 - **One image at a time.** Playful imagery (a knot to untangle, a bear of a project,
@@ -81,8 +81,13 @@ The homepage separates **Professional work** from **Personal work**.
 ### Personal work
 
 1. **Abraham**
-   - Describe it as a trading algorithm/system.
-   - The current claim is that it beats the S&P 500 **in historical testing**; preserve that qualification.
+   - Describe it as a trading system that looks for strong companies having a bad day and
+     reads the news before it buys. Keep it to an elevator pitch.
+   - Entry/exit rules, indicators, and sizing are proprietary; keep them off the site.
+   - The card's $32,359 and chart line are the 70/30 median from the 2018–2025 study in the
+     Abraham repo (`docs/INVESTOR_FAQ_EXTERNAL.md`, `frontend/src/assets/strategy-spy.svg`).
+     Update them together.
+   - The current claim is that it beat the S&P 500 **in historical testing**; preserve that qualification.
    - Do not label Abraham "private" or dwell on its access model.
    - There is no public product link. Send interested visitors to the contact section with language such as "Contact me to learn more."
 2. **GuiltySpark**

@@ -15,7 +15,7 @@ is no published email address or phone number.
 
 ## Personal work
 
-- [Abraham](https://builtbybrendan.com/#contact): A trading algorithm that beats the S&P 500 in historical testing, backed by reproducible research and disciplined risk controls. The historical-testing qualifier is load-bearing: this is a backtested result, not a claim about live or future returns. There is no public product page — enquiries go through the contact form.
+- [Abraham](https://builtbybrendan.com/#contact): An automated trading system that looks for strong companies on price dips and checks the news before it buys. It beat the S&P 500 in historical testing. The historical-testing qualifier is load-bearing: this is a backtested result, not a claim about live or future returns. There is no public product page — enquiries go through the contact form.
 - [GuiltySpark](https://guiltyspark.builtbybrendan.com/): A log monitor and autonomous engineering tool that watches production logs, finds bugs in context, and turns incidents into tested fixes.
 
 ## Contact
